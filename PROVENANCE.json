@@ -1,0 +1,54 @@
+{
+  "paper": "2007.08993v2",
+  "runs": [
+    {
+      "stage": "V2",
+      "role": "A",
+      "provider": "claude",
+      "model": null,
+      "reasoning_effort": null,
+      "client": null,
+      "tokens_input": null,
+      "tokens_cache_read": null,
+      "tokens_cache_write": null,
+      "tokens_output": null,
+      "tokens_reasoning": null,
+      "session_minutes": null,
+      "active_minutes": null,
+      "measured": null
+    },
+    {
+      "stage": "V4",
+      "role": "B",
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "client": "Codex Desktop 0.174.0-alpha.17",
+      "tokens_input": 37954,
+      "tokens_cache_read": 537600,
+      "tokens_cache_write": 0,
+      "tokens_output": 6599,
+      "tokens_reasoning": 337,
+      "session_minutes": 4,
+      "active_minutes": 2,
+      "measured": "transcript"
+    },
+    {
+      "stage": "V5",
+      "role": "C",
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "client": "Codex Desktop 0.174.0-alpha.17",
+      "tokens_input": 26090,
+      "tokens_cache_read": 487168,
+      "tokens_cache_write": 0,
+      "tokens_output": 3858,
+      "tokens_reasoning": 303,
+      "session_minutes": 2,
+      "active_minutes": 0,
+      "measured": "transcript"
+    }
+  ],
+  "coverage": "Only recorded review stages. Unknown fields are null. Session time is distinct from compute and human time. Cache reads and fresh inputs are separate. Rows may overlap. No total is inferred."
+}

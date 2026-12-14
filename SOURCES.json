@@ -1,0 +1,74 @@
+{
+  "paper": "2007.08993v2",
+  "doi": "10.1093/mnras/staa2800",
+  "checked": "2026-12-08T08:44:23+00:00",
+  "paper_files": [
+    {
+      "name": "2007.08993v2.pdf",
+      "url": "https://arxiv.org/pdf/2007.08993v2",
+      "sha256": "825f25cd55140db25b390ad0947a421aca1c4bc1814eb4301e83931ea0ff9118"
+    },
+    {
+      "name": "2007.08993v2-src.tar.gz",
+      "url": "https://arxiv.org/src/2007.08993v2",
+      "sha256": "e7e308aab6b7279d2adae1714fff9d84075a057fbfbf949e8ab449820aec3126"
+    }
+  ],
+  "data_and_software": [
+    {
+      "name": "sdss_DR16_BAOplus_LRG_FSBAO_DMDHfs8.dat",
+      "url": "https://github.com/CobayaSampler/bao_data/blob/bb0c1c9009dc76d1391300e169e8df38fd1096db/sdss_DR16_BAOplus_LRG_FSBAO_DMDHfs8.dat",
+      "sha256": "a098ea4df320ac1c18a9404237a75ae26953e16403a20294beb1d9573be33c56"
+    },
+    {
+      "name": "sdss_DR16_BAOplus_LRG_FSBAO_DMDHfs8_covtot.txt",
+      "url": "https://github.com/CobayaSampler/bao_data/blob/bb0c1c9009dc76d1391300e169e8df38fd1096db/sdss_DR16_BAOplus_LRG_FSBAO_DMDHfs8_covtot.txt",
+      "sha256": "409cabbf4ccf6993053427f5a34d52e6557f2429c17777267459471180e72f96"
+    },
+    {
+      "name": "sdss_DR16_LRG_FSBAO_DMDHfs8.txt",
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/likelihoods/BAO-plus/sdss_DR16_LRG_FSBAO_DMDHfs8.txt",
+      "sha256": "81c29b1b129b7c97e06e60a56e0fc1663f8bcf49e9a916832cbf9e9562238ebf"
+    },
+    {
+      "name": "sdss_DR16_LRG_FSBAO_DMDHfs8_covtot.txt",
+      "url": "https://svn.sdss.org/public/data/eboss/DR16cosmo/tags/v1_0_1/likelihoods/BAO-plus/sdss_DR16_LRG_FSBAO_DMDHfs8_covtot.txt",
+      "sha256": "c33caf5a0a746aeb3e744e5b2cbfdaef6aae087b4d0c2bc39dea6f3fbd4be15a"
+    }
+  ],
+  "plans": [
+    {
+      "file": "PROTOCOL.md",
+      "revision": "18ea0514ae20ac7b909363abe1a7f228f55acff6",
+      "sha256": "e1d8803c86a3e8f94e025016bf183fb315c6deba990d3fae4824576a9117bb15",
+      "date": "2026-12-08T09:07:36+00:00"
+    },
+    {
+      "file": "PROTOCOL-AMENDMENT-1.md",
+      "revision": "d6287f7630793164968fbe2572c39478b635220e",
+      "sha256": "518d207c4cb66889de5f27a71f3b0c4f2a44db83769ab12118d59f038b47e097",
+      "date": "2026-12-08T09:45:44+00:00"
+    },
+    {
+      "file": "PROTOCOL-AMENDMENT-2.md",
+      "revision": "5f1d0cc8c97951e9cab95406bcd47c5dc70fba3c",
+      "sha256": "328d3ed0db3e61da66902625c86c11b5e296dd59ac5442de9a50a8ba612cbc76",
+      "date": "2026-12-08T10:58:19+01:00"
+    }
+  ],
+  "original_routines": {
+    "file": "lrg_consensus.py",
+    "revision": "d6287f7630793164968fbe2572c39478b635220e",
+    "sha256": "dbbf0ef83fc3dd01fb07b73dadf7316f316779529278a2ddab7834acdd449c1a",
+    "date": "2026-12-08T09:45:44+00:00"
+  },
+  "summary_sources": [
+    {
+      "file": "c2.json",
+      "revision": "c0c5141d0610d78cc26a21104d19fc9ca9782d0c",
+      "sha256": "6f7d3201d294b400b9bdcf5f6691ccdb7b4e6884705c88321173d0f7d08cc984",
+      "date": "2026-12-08T10:07:26+00:00"
+    }
+  ],
+  "values_sha256": "5ea237e06bf79d8add56168d379fc37f333b50dbec81251c634158502f23f0f1"
+}

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite the reviewed paper as well as this check."
+title: "Second Derivation review of 2007.08993v2"
+version: 0.1.0-rc2
+authors:
+  - name: Second Derivation
+url: https://github.com/secondderivation/check-arxiv-2007-08993
+references:
+  - type: article
+    title: "The completed SDSS-IV extended Baryon Oscillation Spectroscopic Survey: measurement of the BAO and growth rate of structure of the luminous red galaxy sample from the anisotropic correlation function between redshifts 0.6 and 1"
+    authors:
+      - name: "J. E. Bautista et al."
+    doi: 10.1093/mnras/staa2800
+    url: https://arxiv.org/abs/2007.08993v2
