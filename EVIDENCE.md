@@ -1,17 +1,15 @@
-# eBOSS | Evidence and limits
+# A mean that changes identical inputs
 
-[Reviewed preprint 2007.08993v2](https://arxiv.org/abs/2007.08993v2) · [Journal record](https://doi.org/10.1093/mnras/staa2800) · [Source versions, input URLs and checksums](SOURCES.json)
+Technical finding — not externally confirmed. No author response is recorded for this addendum.
 
-The transverse distance, radial distance and growth estimates are ordered as in Eqs. 56–57. A common mean should survive combination unchanged. In the equal-input example the printed inverse-covariance prefactor instead gives 0.75. This tests the printed expression only. The first reviewer had seen some systematic-error controls before the formal run. Exclude the exploratory diagonal reconstruction from the scientific verdict.
+[2007.08993v2](https://arxiv.org/pdf/2007.08993v2) · Page 13, after equation (42) · [Original review](https://github.com/secondderivation/check-arxiv-2007-08993/blob/62e62ac762c94a7a540cbd0890ee71cd57643c06/REPORT.md)
 
-## Source comparisons and saved results
+The CLPT-GS and TNS exception defines a combined precision equal to half the sum S of the two precisions. The printed mean multiplies the precision-weighted sum by S. For a common input x this gives S²x. A weighted mean must use the inverse of S, or half the combined covariance. The two forms coincide for S equal to the identity, which the paper does not require.
 
-Equations (56) and (57) give the distance ratios 17.65 and 19.77 and the growth observable 0.473. Compare the ordered means and covariance in [the two release summaries](values.json). The equal-input counterexample above tests the expression after Eq. (42), also on journal page 746. Table 11 and Sections 4.3 and 5.3 connect the 1.09 pull width to the statistical growth error before systematic errors are added. In the paragraph after Eq. (57), the factor 1.09 could scale the growth standard deviation alone or also its cross terms through a row and column rescaling. The starting matrix for the 6%, 13% and 20% changes is unspecified. The two final products cannot distinguish these procedures.
+In units ten times as large numerically, the inputs become 30 with variance 400. The literal rule gives 3/4000 instead of 30. The matrix example uses a common covariance with diagonal (4, 2) and off-diagonal 1. Calling the output an information vector would conflict with its definition as the combined data vector. The same expression appears in the [journal version, p. 746](https://doi.org/10.1093/mnras/staa2800).
 
-## What the code checks
+The released means and covariance still reproduce. The historical implementation is unknown. The general method and the downstream cosmological inference are outside this test.
 
-Compare the two releases and round the means and six distinct covariance entries. Run `python3 reproduce.py` from the extracted directory. The script verifies [values.json](values.json) before use. Its success covers these calculations only. The saved summaries are derived from the review, so this is not an independent analysis of raw observations. All other comparisons are documentary here.
+## Offline check
 
-[Original method excerpts](METHOD.md) · [Decision rules](PROTOCOL.md) · [Recorded review resources](PROVENANCE.json)
-
-The DOI identifies the journal article. Version equivalence and absence of corrections are not assumed. Clustering fits, mock catalogues and the unreported intermediate covariance matrices remain outside the checked scope.
+Compare scalar and matrix combinations, including the effect of changing units. The script and derived tables, where included, are Second Derivation verification material. No paper, author software or underlying survey data are bundled.
